@@ -137,8 +137,8 @@ This project is licensed under the MIT License.
 
 ## 👩‍💻 Author
 
-**Nisha Pandey**
-GitHub: https://github.com/Nisha-pandey67
+**Abhishek Raj**
+GitHub: https://github.com/pdabhishekraj88
 
 ---
 
